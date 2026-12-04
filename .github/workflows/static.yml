@@ -9,6 +9,11 @@ on:
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+  # Daily redeploy so the citation and download counts stay current
+  # (GitHub pauses schedules after 60 days without commits; re-enable it in the Actions tab.)
+  schedule:
+    - cron: "23 7 * * *"
+
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
@@ -33,6 +38,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
+      - name: Refresh citation and download counts
+        # Google Scholar sometimes blocks CI; the committed assets/data/stats.json then stays as it is.
+        continue-on-error: true
+        run: python3 .github/scripts/fetch_stats.py
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

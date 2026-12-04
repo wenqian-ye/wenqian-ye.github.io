@@ -1,0 +1,321 @@
+{
+ "scholar": {
+  "citations": 2597,
+  "h_index": 18,
+  "i10_index": 25,
+  "papers": {
+   "IjCSPb-OGe4C": {
+    "title": "A survey on multimodal large language models for autonomous driving",
+    "citations": 872,
+    "cites": "4362842677674220403"
+   },
+   "ufrVoPGSRksC": {
+    "title": "The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning",
+    "citations": 282,
+    "cites": "14180650253390850002,959129972711833724,14191668357876455408"
+   },
+   "Tyk-4Ss8FVUC": {
+    "title": "Drive as you speak: Enabling human-like interaction with large language models in autonomous vehicles",
+    "citations": 252,
+    "cites": "6327080753062313282"
+   },
+   "zYLM7Y9cAGgC": {
+    "title": "Receive, reason, and react: Drive as you say, with large language models in autonomous vehicles",
+    "citations": 230,
+    "cites": "5409906793871363987"
+   },
+   "MXK_kJrjxJIC": {
+    "title": "MAPLM: A Real-World Large-Scale Vision-Language Benchmark for Map and Traffic Scene Understanding",
+    "citations": 139,
+    "cites": "1416097965495507901,14551091005837653590"
+   },
+   "Y0pCki6q_DkC": {
+    "title": "Lampilot: An open benchmark dataset for autonomous driving with language model programs",
+    "citations": 122,
+    "cites": "7365596541269001341,137151282102217641"
+   },
+   "Zph67rFs4hoC": {
+    "title": "EHRMamba: Towards Generalizable and Scalable Foundation Models for Electronic Health Records",
+    "citations": 119,
+    "cites": "8669467684045886444,3875306532401708242"
+   },
+   "qjMakFHDy7sC": {
+    "title": "What is the Visual Cognition Gap between Humans and Multimodal LLMs?",
+    "citations": 51,
+    "cites": "2717036321870461877"
+   },
+   "d1gkVwhDpl0C": {
+    "title": "ViTASD: Robust vision transformer baselines for autism spectrum disorder facial diagnosis",
+    "citations": 45,
+    "cites": "1525753612286803832"
+   },
+   "4JMBOYKVnBMC": {
+    "title": "MM-SpuBench: Towards Better Understanding of Spurious Biases in Multimodal LLMs",
+    "citations": 39,
+    "cites": "16674626285752266790"
+   },
+   "2osOgNQ5qMEC": {
+    "title": "MACP: Efficient model adaptation for cooperative perception",
+    "citations": 39,
+    "cites": "2083233941548187279"
+   },
+   "4DMP91E08xMC": {
+    "title": "Position: prospective of autonomous driving-multimodal LLMs, world models, embodied intelligence, AI alignment, and mamba",
+    "citations": 35,
+    "cites": "17146929927664126200,3508732456145211414"
+   },
+   "RHpTSmoSYBkC": {
+    "title": "On-Board Vision-Language Models (VLMs) for Personalized Motion Control of Autonomous Vehicles",
+    "citations": 34,
+    "cites": "10697066252651195503,10858328651719626411"
+   },
+   "hqOjcs7Dif8C": {
+    "title": "CEMFormer: Learning to Predict Driver Intentions from In-Cabin and External Cameras via Spatial-Temporal Transformers",
+    "citations": 33,
+    "cites": "17827208101241675343"
+   },
+   "_FxGoFyzp5QC": {
+    "title": "Mitigating Transformer Overconfidence via Lipschitz Regularization",
+    "citations": 32,
+    "cites": "15203008009729655075,12020062215680756889"
+   },
+   "ULOm3_A8WrAC": {
+    "title": "Medical video generation for disease progression simulation",
+    "citations": 27,
+    "cites": "4324742872729706583,17663043022202130709,910796233427642932"
+   },
+   "roLk4NBRz8UC": {
+    "title": "Learning Robust Classifiers with Self-Guided Spurious Correlation Mitigation",
+    "citations": 26,
+    "cites": "15642465718257480559"
+   },
+   "WF5omc3nYNoC": {
+    "title": "Human-Autonomy Teaming on Autonomous Vehicles with Large Language Model-Enabled Human Digital Twins",
+    "citations": 18,
+    "cites": "12549599450834453265"
+   },
+   "KlAtU1dfN6UC": {
+    "title": "MpoxVLM: A Vision-Language Model for Diagnosing Skin Lesions from Mpox Virus Infection",
+    "citations": 16,
+    "cites": "16494410375836711081"
+   },
+   "3fE2CSJIrl8C": {
+    "title": "Learning autonomous driving tasks via human feedbacks with large language models",
+    "citations": 16,
+    "cites": "11107774210691871353"
+   },
+   "UeHWp8X0CEIC": {
+    "title": "Benchmarking Spurious Bias in Few-Shot Image Classifiers",
+    "citations": 15,
+    "cites": "4169378374530422301"
+   },
+   "YFjsv_pBGBYC": {
+    "title": "Spurious correlations in machine learning: A survey, 2024",
+    "citations": 15,
+    "cites": "6679025184936970887"
+   },
+   "4TOpqqG69KYC": {
+    "title": "Recent Advances, Applications and Open Challenges in Machine Learning for Health: Reflections from Research Roundtables at ML4H 2024 Symposium",
+    "citations": 14,
+    "cites": "1668648280115922919"
+   },
+   "0EnyYjriUFMC": {
+    "title": "Spuriousness-Aware Meta-Learning for Learning Robust Classifiers",
+    "citations": 14,
+    "cites": "17886329777581937435"
+   },
+   "R3hNpaxXUhUC": {
+    "title": "Rectifying Shortcut Behaviors in Preference-based Reward Learning",
+    "citations": 10,
+    "cites": "631011915236246083"
+   },
+   "9ZlFYXVOiuMC": {
+    "title": "Improving Group Robustness on Spurious Correlation via Evidential Alignment",
+    "citations": 9,
+    "cites": "5603916466467168277"
+   },
+   "9yKSN-GCB0IC": {
+    "title": "Combining FCA-Map with representation learning for aligning large biomedical ontologies",
+    "citations": 9,
+    "cites": "1766108596169018081"
+   },
+   "_Qo2XoVZTnwC": {
+    "title": "SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias",
+    "citations": 8,
+    "cites": "9669813006404462136"
+   },
+   "e5wmG9Sq2KIC": {
+    "title": "RECON: Reasoning with Condensation for Efficient Retrieval-Augmented Generation",
+    "citations": 8,
+    "cites": "13742025745264497242"
+   },
+   "Wp0gIr-vW9MC": {
+    "title": "ShortcutProbe: Probing Prediction Shortcuts for Learning Robust Models",
+    "citations": 8,
+    "cites": "10190809629774840152"
+   },
+   "M05iB0D1s5AC": {
+    "title": "A Survey on Multimodal Large Language Models for Autonomous Driving. 2024 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), 958–979",
+    "citations": 8,
+    "cites": "16338457494495424471"
+   },
+   "mVmsd5A6BfQC": {
+    "title": "NeuronTune: Towards Self-Guided Spurious Bias Mitigation",
+    "citations": 7,
+    "cites": "11762010663700828903"
+   },
+   "lSLTfruPkqcC": {
+    "title": "Spurious correlations in machine learning: A survey. arXiv",
+    "citations": 7,
+    "cites": "10161339505732880050"
+   },
+   "Se3iqnhoufwC": {
+    "title": "Imagined subgoals for hierarchical goal-conditioned policies",
+    "citations": 6,
+    "cites": "16170645874568176357"
+   },
+   "W7OEmFMy1HYC": {
+    "title": "Adversarial examples generation for reducing implicit gender bias in pre-trained models",
+    "citations": 5,
+    "cites": "10389627017587349086"
+   },
+   "GnPB-g6toBAC": {
+    "title": "Towards Robustness against Typographic Attack with Training-free Concept Localization",
+    "citations": 4,
+    "cites": "12417570200226223155"
+   },
+   "7PzlFSSx8tAC": {
+    "title": "Towards Unveiling Predictive Uncertainty Vulnerabilities in the Context of the Right to Be Forgotten",
+    "citations": 4,
+    "cites": "12769824013737019356"
+   },
+   "RGFaLdJalmkC": {
+    "title": "Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget",
+    "citations": 3,
+    "cites": "13740103514071875617"
+   },
+   "TFP_iSt0sucC": {
+    "title": "Receive, Reason, and React: Drive as You Say, With Large Language Models in Autonomous Vehicles. IEEE Intelligent Transportation Systems Magazine 16, 81–94",
+    "citations": 3,
+    "cites": "2232458622569169756"
+   },
+   "70eg2SAEIzsC": {
+    "title": "What is the visual cognition gap between humans and multimodal llms?, 2025",
+    "citations": 3,
+    "cites": "13176441610675376096"
+   },
+   "SeFeTyx0c_EC": {
+    "title": "Capturing in-context learning dynamics with task operators",
+    "citations": 2,
+    "cites": "3574377492865226001"
+   },
+   "RYcK_YlVTxYC": {
+    "title": "ProofEvolve: Neuro-Symbolic Evolution for Formal Automated Theorem Proving",
+    "citations": 2,
+    "cites": "11953239024622889005"
+   },
+   "J_g5lzvAfSwC": {
+    "title": "ALPS: Measuring valid creativity in large language models with mathematical construction",
+    "citations": 2,
+    "cites": "859302588667945854"
+   },
+   "_kc_bZDykSQC": {
+    "title": "Workshop on ai for children: Healthcare, psychology, education",
+    "citations": 2,
+    "cites": "11339153737683625372"
+   },
+   "4OULZ7Gr8RgC": {
+    "title": "Heterogeneous Agentic Coevolution",
+    "citations": 1,
+    "cites": "16558317267717444755"
+   },
+   "NaGl4SEjCO4C": {
+    "title": "Concept-residual representation expansion for robustness to spurious correlations",
+    "citations": 1,
+    "cites": "5652364629659974377"
+   },
+   "cFHS6HbyZ2cC": {
+    "title": "Label-Free Localization and Test-Time Suppression of CLIP's Typographic Circuits",
+    "citations": 0,
+    "cites": ""
+   },
+   "dfsIfKJdRG4C": {
+    "title": "Structure, Not Sequence: Tracking and Validating Folding Mechanisms in ESMFold's Trunk with Sparse Autoencoders",
+    "citations": 0,
+    "cites": ""
+   },
+   "HoB7MX3m0LUC": {
+    "title": "LabBook: Harnessing Experimental History for Efficient LLM-Driven Discovery",
+    "citations": 0,
+    "cites": ""
+   },
+   "pqnbT2bcN3wC": {
+    "title": "Rethinking Reasoning Paths as Phase-Structured Trajectories",
+    "citations": 0,
+    "cites": ""
+   },
+   "BqipwSGYUEgC": {
+    "title": "A Sober Look at Agentic Misalignment in Automated Workflows",
+    "citations": 0,
+    "cites": ""
+   },
+   "fPk4N6BV_jEC": {
+    "title": "Receive, Reason, and React: Drive as You Say, With Large Language Models in Autonomous Vehicles",
+    "citations": 0,
+    "cites": ""
+   },
+   "zA6iFVUQeVQC": {
+    "title": "Spurious correlations in machine learning: A survey",
+    "citations": 0,
+    "cites": ""
+   },
+   "LkGwnXOMwfcC": {
+    "title": "Uncertainty Estimation in Deterministic Vision Transformer",
+    "citations": 0,
+    "cites": ""
+   },
+   "35N4QoGY0k4C": {
+    "title": "Twitch live streaming quality of service based on deep feature",
+    "citations": 0,
+    "cites": ""
+   },
+   "a0OBvERweLwC": {
+    "title": "A Concept Bottleneck Is Only as Faithful as Its Concepts: Auditing Explanation Faithfulness in Dermatology AI Across SkinTones",
+    "citations": 0,
+    "cites": ""
+   },
+   "yD5IFk8b50cC": {
+    "title": "Does LLM Loneliness Detection Align with Expert Evidence?",
+    "citations": 0,
+    "cites": ""
+   },
+   "u_35RYKgDlwC": {
+    "title": "Learn from Known Unknowns: A Unified Empirical Bayesian Framework for Improving Group Robustness",
+    "citations": 0,
+    "cites": ""
+   },
+   "rO6llkc54NcC": {
+    "title": "Mitigating Spurious Bias with Last-Layer Selective Activation Retraining",
+    "citations": 0,
+    "cites": ""
+   },
+   "3s1wT3WcHBgC": {
+    "title": "Vitasd: Robust Vision Transformer Baselines for Autism Spectrum Disorder Facial Diagnosis",
+    "citations": 0,
+    "cites": ""
+   },
+   "ZHo1McVdvXMC": {
+    "title": "Benchmarking Visual Cognition of Multimodal LLMs via Matrix Reasoning",
+    "citations": 0,
+    "cites": ""
+   }
+  },
+  "updated": "2026-12-02"
+ },
+ "hf": {
+  "mmbench/MM-SpuBench": {
+   "downloads": 12899
+  },
+  "updated": "2026-12-02"
+ }
+}

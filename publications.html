@@ -4,15 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Publications · Wenqian Ye</title>
-  <meta name="description" content="Publications of Wenqian Ye, organized by research theme." />
+  <meta name="description" content="Publications of Wenqian Ye by year, with a filter by research theme." />
+
+  <link rel="canonical" href="https://wenqian-ye.github.io/publications.html" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Publications · Wenqian Ye" />
-  <meta property="og:description" content="Publications of Wenqian Ye, organized by research theme." />
+  <meta property="og:description" content="Publications of Wenqian Ye by year, with a filter by research theme." />
   <meta property="og:url" content="https://wenqian-ye.github.io/publications.html" />
   <meta property="og:image" content="https://wenqian-ye.github.io/assets/profile-pics/profile_pic.jpeg" />
   <meta name="twitter:card" content="summary" />
-  <meta name="theme-color" content="#0d9488" />
+  <meta name="theme-color" content="#0f766e" />
 
   <link rel="icon" type="image/png" href="/libs/icon.png" />
   <link rel="shortcut icon" type="image/png" href="/libs/icon.png" />
@@ -20,7 +22,7 @@
 
   <link rel="stylesheet" href="/libs/external/font-awesome-4.7.0/css/font-awesome.min.css" />
   <link rel="stylesheet" href="/libs/external/academicons-1.8.6/css/academicons.min.css" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261202" />
 
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-7YM94T4RDX"></script>
@@ -36,8 +38,8 @@
 <nav>
   <a class="site-name" href="/">Wenqian Ye</a>
   <ul>
-    <li><a href="/index.html">About</a></li>
-    <li><a href="/publications.html" class="active">Publications</a></li>
+    <li><a href="/">About</a></li>
+    <li><a href="/publications.html" class="active" aria-current="page">Publications</a></li>
     <li><a href="/experience.html">Experience</a></li>
     <li><a href="/teaching.html">Teaching</a></li>
     <li><a href="/service.html">Service</a></li>
@@ -46,79 +48,187 @@
 
 <div class="container">
   <h1 class="page-title">Publications</h1>
-  <p style="font-size:14px;color:#666;">
+  <p class="note-small">
     Browse all papers, or filter by research theme. See also my
-    <a href="https://scholar.google.com/citations?user=g0xeSH8AAAAJ" target="_blank">Google Scholar</a>.
-    <span style="color:#888;">&nbsp;&nbsp;† denotes equal contribution.</span>
+    <a href="https://scholar.google.com/citations?user=g0xeSH8AAAAJ" target="_blank">Google Scholar</a> (<span data-stat="scholar.citations">2,597</span> citations, h-index <span data-stat="scholar.h_index">18</span>).
+    &dagger; denotes equal contribution.
   </p>
 
   <div class="tabs">
-    <button class="tab-btn active" data-target="pub-all">All</button>
-    <button class="tab-btn" data-target="pub-selected">Selected</button>
-    <button class="tab-btn" data-target="pub-foundation">ML Foundation</button>
-    <button class="tab-btn" data-target="pub-safety">Safety Alignment</button>
-    <button class="tab-btn" data-target="pub-discovery">AI for Scientific Discovery</button>
-    <button class="tab-btn" data-target="pub-applications">Applications</button>
+    <button class="tab-btn active" aria-pressed="true" data-target="pub-all">All</button>
+    <button class="tab-btn" aria-pressed="false" data-target="pub-selected">Selected</button>
+    <button class="tab-btn" aria-pressed="false" data-target="pub-foundation">Foundation of Generalization</button>
+    <button class="tab-btn" aria-pressed="false" data-target="pub-safety">LLM Alignment</button>
+    <button class="tab-btn" aria-pressed="false" data-target="pub-discovery">Self-Improving Intelligence</button>
+    <button class="tab-btn" aria-pressed="false" data-target="pub-applications">Applications</button>
   </div>
 
-  <!-- ═══════════════ ALL ═══════════════ -->
-  <div class="tab-pane active" id="pub-all">
+  <div id="pub-list">
 
-    <div class="year-head">Preprints / Under Review</div>
+    <div class="year-head">Under Review</div>
 
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">A Sober Look at Agentic Misalignment in Automated Workflows</div>
+    <div class="paper" data-scholar="4OULZ7Gr8RgC" data-tags="selected discovery">
+      <span class="venue-tag preprint">Under Review</span>
+      <div class="title">Heterogeneous Agentic Coevolution</div>
+      <div class="authors"><span class="me">Wenqian Ye</span>, Ziwei Guan, Zi Yang, Shivani Modi, Cici Cong Wu, Yunlong He, Yuxin Chen, Zhengyu Zhang, Liang Luo, Venkatesh Ranganathan, Jianhui Sun, Yantao Yao, Wenlin Chen, Buyun Zhang, Ellie Dingqiao Wen, Henry Kautz, Aidong Zhang</div>
+      <div class="journal">Under review, 2026.</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2610.16078" target="_blank">arXiv</a>
+        <a href="https://wenqian-ye.github.io/hace/" target="_blank">Project Page</a>
+      </div>
+    </div>
+
+    <div class="paper" data-tags="selected discovery">
+      <span class="venue-tag preprint">Under Review</span>
+      <div class="title">Learning to Theorize the Continuous World Beyond Observation</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
+      <div class="journal">Under review, 2026.</div>
+    </div>
+
+    <div class="paper" data-scholar="BqipwSGYUEgC" data-tags="selected safety">
+      <span class="venue-tag preprint">Under Review</span>
+      <div class="title">A Sober Look at Agentic Misalignment in Automated Workflows</div>
+      <div class="authors"><span class="me">Wenqian Ye</span>, Bo Yuan, Zhichao Xu, Yijun Tian, Yawei Wang, Henry Kautz, Aidong Zhang</div>
       <div class="journal">Under review, 2026.</div>
       <div class="paper-links"><a href="https://arxiv.org/abs/2605.24197" target="_blank">arXiv</a></div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">Demystifying and Accelerating Emergence to New Tasks in Reinforcement Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
+    <div class="paper" data-scholar="HoB7MX3m0LUC" data-tags="selected discovery">
+      <span class="venue-tag preprint">Under Review</span>
+      <div class="title">LabBook: Harnessing Experimental History for Efficient LLM-Driven Discovery</div>
+      <div class="authors">Bo Yuan, <span class="me">Wenqian Ye</span>, Zelin Zhao, Lama Moukheiber, Henry Kautz, Aidong Zhang, Yongxin Chen</div>
       <div class="journal">Under review, 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2610.00675" target="_blank">arXiv</a></div>
     </div>
+
+    <div class="year-head">2027</div>
+
+    <div class="paper" data-scholar="RYcK_YlVTxYC" data-tags="selected discovery">
+      <span class="venue-tag">AAAI'27</span>
+      <div class="title">ProofEvolve: Neuro-Symbolic Evolution for Formal Automated Theorem Proving</div>
+      <div class="authors"><span class="me">Wenqian Ye</span>, Ziwei Guan, Eric Xie, Bohan Liu, Shivani Modi, Buyun Zhang, Ellie Dingqiao Wen, Henry Kautz, Aidong Zhang</div>
+      <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2027.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2608.26334" target="_blank">arXiv</a></div>
+    </div>
+
+    <div class="paper" data-scholar="cFHS6HbyZ2cC" data-tags="safety">
+      <span class="venue-tag">AAAI'27</span>
+      <div class="title">Label-Free Localization and Test-Time Suppression of CLIP's Typographic Circuits</div>
+      <div class="authors">Bohan Liu, <span class="me">Wenqian Ye</span>, Guangzhi Xiong, Zhenghao He, Sanchit Sinha, Aidong Zhang</div>
+      <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2027.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2611.01513" target="_blank">arXiv</a></div>
+    </div>
+
 
     <div class="year-head">2026</div>
 
-    <div class="paper">
-      <span class="venue-tag">KDD'26</span>
+    <div class="paper" data-scholar="SeFeTyx0c_EC" data-tags="selected foundation safety">
+      <span class="venue-tag">NeurIPS'26</span>
+      <div class="title">Capturing In-Context Learning Dynamics with Task Operators</div>
+      <div class="authors">Guangzhi Xiong, Zhenghao He, Bohan Liu, Sanchit Sinha, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
+      <div class="journal">Conference on Neural Information Processing Systems (NeurIPS), 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2610.01054" target="_blank">arXiv</a></div>
+    </div>
+
+    <div class="paper" data-scholar="RGFaLdJalmkC" data-tags="">
+      <span class="venue-tag">SIGIR-AP'26</span>
+      <div class="title">Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget</div>
+      <div class="authors">Zhichao Xu, Xueguang Ma, Shengyao Zhuang, Luyu Gao, <span class="me">Wenqian Ye</span>, Yu Wang, Jamie Callan, Jimmy Lin</div>
+      <div class="journal">Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region (SIGIR-AP), 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2608.00916" target="_blank">arXiv</a></div>
+    </div>
+
+    <div class="paper" data-scholar="a0OBvERweLwC" data-tags="applications">
+      <span class="venue-tag">ML4H'26</span>
+      <div class="title">A Concept Bottleneck Is Only as Faithful as Its Concepts: Auditing Explanation Faithfulness in Dermatology AI Across SkinTones</div>
+      <div class="authors">Shuaibu Shehu, Mohammed Safiya, <span class="me">Wenqian Ye</span>, Raheem Qudus Oriyomi</div>
+      <div class="journal">Machine Learning for Health Symposium (ML4H), 2026.</div>
+      <div class="paper-links"><a href="https://openreview.net/forum?id=vmJcoiF8bi" target="_blank">OpenReview</a></div>
+    </div>
+
+    <div class="paper" data-scholar="yD5IFk8b50cC" data-tags="applications">
+      <span class="venue-tag">ML4H'26</span>
+      <div class="title">Does LLM Loneliness Detection Align with Expert Evidence?</div>
+      <div class="authors">Ahhyun Yuh, Hyonyoung Choi, <span class="me">Wenqian Ye</span>, Christin Iroegbu, Lea Ann Matura, George Demiris, Oleg Sokolsky, Insup Lee</div>
+      <div class="journal">Machine Learning for Health Symposium (ML4H), Findings Track, 2026.</div>
+      <div class="paper-links"><a href="https://openreview.net/forum?id=hoBQev5xB0" target="_blank">OpenReview</a></div>
+    </div>
+
+    <div class="paper" data-scholar="NaGl4SEjCO4C" data-tags="foundation">
+      <span class="venue-tag">KDD'26</span><span class="badge">Oral</span>
       <div class="title">Concept-Residual Representation Expansion for Robustness to Spurious Correlations</div>
       <div class="authors">Eric Xie, Guangzhi Xiong, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
       <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026.</div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="GnPB-g6toBAC" data-tags="safety">
       <span class="venue-tag">ECCV'26</span>
       <div class="title">Towards Robustness against Typographic Attack with Training-free Concept Localization</div>
       <div class="authors">Bohan Liu, <span class="me">Wenqian Ye</span>, Guangzhi Xiong, Zhenghao He, Sanchit Sinha, Aidong Zhang</div>
       <div class="journal">European Conference on Computer Vision (ECCV), 2026.</div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="4JMBOYKVnBMC" data-tags="selected foundation safety">
       <span class="venue-tag">KDD'26</span><span class="badge">Oral @ NeurIPS RBFM</span>
       <div class="title">MM-SpuBench: Towards Better Understanding of Spurious Biases in Multimodal LLMs</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Bohan Liu, Guangtao Zheng, Di Wang, Xu Cao, Yunsheng Ma, Bolin Lai, James Rehg, Aidong Zhang</div>
       <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026.</div>
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2406.17126" target="_blank">arXiv</a>
-        <a href="https://huggingface.co/datasets/mmbench/MM-SpuBench" target="_blank">Data</a>
+        <a href="https://huggingface.co/datasets/mmbench/MM-SpuBench" target="_blank">Data <span class="count" data-hf="mmbench/MM-SpuBench">12,899 downloads</span></a>
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="ufrVoPGSRksC" data-tags="selected foundation">
+      <span class="venue-tag">TMLR'26</span>
+      <div class="title">The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning</div>
+      <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Luyang Jiang&dagger;, Eric Xie&dagger;, Guangtao Zheng, Yunsheng Ma, Xu Cao, Dongliang Guo, Daiqing Qi, Zeyu He, Yijun Tian, Christopher W. Porter, Megan Coffee, Zhe Zeng, Sheng Li, Ziran Wang, Ting-Hao (Kenneth) Huang, James M. Rehg, Henry Kautz, Aidong Zhang</div>
+      <div class="journal">Transactions on Machine Learning Research (TMLR), 2026. Shorter version at the ICML DMLR Workshop, 2024.</div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2402.12715" target="_blank">arXiv</a>
+        <a href="https://github.com/wenqian-ye/Awesome-Spurious-Correlations-Papers" target="_blank">Paper List</a>
+      </div>
+    </div>
+
+    <div class="paper" data-scholar="_Qo2XoVZTnwC" data-tags="selected foundation safety">
       <span class="venue-tag">AAAI'26</span>
       <div class="title">SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Di Wang, Guangtao Zheng, Bohan Liu, Aidong Zhang</div>
       <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2511.13005" target="_blank">arXiv</a></div>
+      <div class="paper-links">
+        <a href="https://arxiv.org/abs/2511.13005" target="_blank">arXiv</a>
+        <a href="https://github.com/wenqian-ye/spurious_vlm" target="_blank">Code</a>
+      </div>
     </div>
+
+    <div class="paper" data-scholar="dfsIfKJdRG4C" data-tags="discovery">
+      <span class="venue-tag preprint">Tech Report</span>
+      <div class="title">Structure, Not Sequence: Tracking and Validating Folding Mechanisms in ESMFold's Trunk with Sparse Autoencoders</div>
+      <div class="authors">Bohan Liu, Xiaohan Fan, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
+      <div class="journal">arXiv preprint, 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2610.36226" target="_blank">arXiv</a></div>
+    </div>
+
+    <div class="paper" data-scholar="pqnbT2bcN3wC" data-tags="foundation">
+      <span class="venue-tag preprint">Tech Report</span>
+      <div class="title">Rethinking Reasoning Paths as Phase-Structured Trajectories</div>
+      <div class="authors">Zhenghao He, Guangzhi Xiong, Sanchit Sinha, Bohan Liu, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
+      <div class="journal">arXiv preprint, 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2609.36461" target="_blank">arXiv</a></div>
+    </div>
+
+    <div class="paper" data-scholar="J_g5lzvAfSwC" data-tags="discovery">
+      <span class="venue-tag preprint">Tech Report</span>
+      <div class="title">ALPS: Measuring Valid Creativity in Large Language Models with Mathematical Construction</div>
+      <div class="authors">Eric Xie, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
+      <div class="journal">arXiv preprint, 2026.</div>
+      <div class="paper-links"><a href="https://arxiv.org/abs/2608.15979" target="_blank">arXiv</a></div>
+    </div>
+
 
     <div class="year-head">2025</div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="R3hNpaxXUhUC" data-tags="selected safety">
       <span class="venue-tag">NeurIPS'25</span>
       <div class="title">Rectifying Shortcut Behaviors in Preference-based Reward Learning</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
@@ -126,14 +236,14 @@
       <div class="paper-links"><a href="https://arxiv.org/abs/2510.19050" target="_blank">arXiv</a></div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="RHpTSmoSYBkC" data-tags="applications">
       <span class="venue-tag">IROS'25</span>
       <div class="title">On-Board Vision-Language Models (VLMs) for Personalized Motion Control of Autonomous Vehicles</div>
       <div class="authors">Can Cui, Zichong Yang, Yupeng Zhou, Juntong Peng, Sung-Yeon Park, Cong Zhang, Yunsheng Ma, Xu Cao, <span class="me">Wenqian Ye</span>, Yiheng Feng, Jitesh H. Panchal, Lingxi Li, Yaobin Chen, Ziran Wang</div>
       <div class="journal">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025.</div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="7PzlFSSx8tAC" data-tags="foundation">
       <span class="venue-tag">CIKM'25</span>
       <div class="title">Towards Unveiling Predictive Uncertainty Vulnerabilities in the Context of the Right to Be Forgotten</div>
       <div class="authors">Wei Qian, Chenxu Zhao, Yangyi Li, <span class="me">Wenqian Ye</span>, Mengdi Huai</div>
@@ -141,8 +251,8 @@
       <div class="paper-links"><a href="https://arxiv.org/pdf/2508.07458" target="_blank">PDF</a></div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag">KDD'25</span><span class="badge award">🏆 Best Paper Award</span>
+    <div class="paper" data-scholar="9ZlFYXVOiuMC" data-tags="selected foundation">
+      <span class="venue-tag">KDD'25</span><span class="badge award"><i class="fa fa-trophy" aria-hidden="true"></i> Best Paper Award</span>
       <div class="title">Improving Group Robustness on Spurious Correlation via Evidential Alignment</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
       <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2025.</div>
@@ -150,10 +260,12 @@
       <div class="paper-links">
         <a href="https://arxiv.org/abs/2506.11347" target="_blank">arXiv</a>
         <a href="https://github.com/wenqian-ye/evidential_alignment" target="_blank">Code</a>
+        <a href="https://kdd.org/awards/view/2025-sigkdd-best-paper-award-winners" target="_blank">Award</a>
+        <a href="https://engineering.virginia.edu/department/computer-science/blogs/machine-learning-team-earns-best-paper-award-kdd-2025" target="_blank">UVA News</a>
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="mVmsd5A6BfQC" data-tags="selected foundation">
       <span class="venue-tag">ICML'25</span>
       <div class="title">NeuronTune: Towards Self-Guided Spurious Bias Mitigation</div>
       <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
@@ -164,7 +276,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="Wp0gIr-vW9MC" data-tags="foundation">
       <span class="venue-tag">IJCAI'25</span>
       <div class="title">ShortcutProbe: Probing Prediction Shortcuts for Learning Robust Models</div>
       <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
@@ -175,7 +287,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="qjMakFHDy7sC" data-tags="applications">
       <span class="venue-tag">COLM'25</span>
       <div class="title">What is the Visual Cognition Gap between Humans and Multimodal LLMs?</div>
       <div class="authors">Xu Cao, Yifan Shen, Bolin Lai, <span class="me">Wenqian Ye</span>, Yunsheng Ma, Joerg Heintz, Jintai Chen, Jianguo Cao, James M. Rehg</div>
@@ -183,22 +295,14 @@
       <div class="paper-links"><a href="https://arxiv.org/pdf/2406.10424" target="_blank">PDF</a></div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag">TMLR'25</span>
-      <div class="title">The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Luyang Jiang&dagger;, Eric Xie&dagger;, Guangtao Zheng, Yunsheng Ma, Xu Cao, Dongliang Guo, Daiqing Qi, Zeyu He, Yijun Tian, Megan Coffee, Zhe Zeng, Sheng Li, Ting-hao (Kenneth) Huang, Ziran Wang, James M. Rehg, Henry Kautz, Aidong Zhang</div>
-      <div class="journal">Transactions on Machine Learning Research (TMLR), 2025. Shorter version at the ICML DMLR Workshop, 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2402.12715" target="_blank">arXiv</a></div>
+    <div class="paper" data-scholar="4DMP91E08xMC" data-tags="applications">
+      <span class="venue-tag">WACVW'25</span>
+      <div class="title">Position: Prospective of Autonomous Driving: Multimodal LLMs, World Models, Embodied Intelligence, AI Alignment, and Mamba</div>
+      <div class="authors">Yunsheng Ma, <span class="me">Wenqian Ye</span>, Can Cui, Haiming Zhang, Shuo Xing, Fucai Ke, Jinhong Wang, Chenglin Miao, Jintai Chen, Hamid Rezatofighi, Zhen Li, Guangtao Zheng, Chao Zheng, Tianjiao He, Manmohan Chandraker, Burhaneddin Yaman, Xin Ye, Hang Zhao, Xu Cao</div>
+      <div class="journal">IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), LLVM-AD Workshop, 2025.</div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag">WACV'25</span>
-      <div class="title">Position: Prospective of Autonomous Driving — Multimodal LLMs, World Models, Embodied Intelligence, AI Alignment, and Mamba</div>
-      <div class="authors">Yunsheng Ma, <span class="me">Wenqian Ye</span>, Can Cui, et al.</div>
-      <div class="journal">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025.</div>
-    </div>
-
-    <div class="paper">
+    <div class="paper" data-scholar="4TOpqqG69KYC" data-tags="applications">
       <span class="venue-tag">ML4H'24</span>
       <div class="title">Recent Advances, Applications and Open Challenges in Machine Learning for Health: Reflections from Research Roundtables at the ML4H 2024 Symposium</div>
       <div class="authors">Amin Adibi, Xu Cao, Zongliang Ji, Jivat Neet Kaur, Winston Chen, Elizabeth Healey, Brighton Nuwagira, <span class="me">Wenqian Ye</span>, et al.</div>
@@ -206,17 +310,18 @@
       <div class="paper-links"><a href="https://arxiv.org/abs/2502.06693" target="_blank">arXiv</a></div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
+    <div class="paper" data-scholar="e5wmG9Sq2KIC" data-tags="">
+      <span class="venue-tag preprint">Tech Report</span>
       <div class="title">RECON: Reasoning with Condensation for Efficient Retrieval-Augmented Generation</div>
       <div class="authors">Zhichao Xu, Minheng Wang, Yawei Wang, <span class="me">Wenqian Ye</span>, Yuntao Du, Yunpu Ma, Yijun Tian</div>
       <div class="journal">arXiv preprint, 2025.</div>
       <div class="paper-links"><a href="https://arxiv.org/abs/2510.10448" target="_blank">arXiv</a></div>
     </div>
 
+
     <div class="year-head">2024</div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="Y0pCki6q_DkC" data-tags="selected applications">
       <span class="venue-tag">CVPR'24</span>
       <div class="title">LaMPilot: An Open Benchmark Dataset for Autonomous Driving with Language Model Programs</div>
       <div class="authors">Yunsheng Ma, Can Cui, Xu Cao, <span class="me">Wenqian Ye</span>, Peiran Liu, Juanwu Lu, Amr Abdelraouf, Rohit Gupta, Kyungtae Han, Aniket Bera, James Rehg, Ziran Wang</div>
@@ -227,7 +332,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="MXK_kJrjxJIC" data-tags="applications">
       <span class="venue-tag">CVPR'24</span>
       <div class="title">MAPLM: A Real-World Large-Scale Vision-Language Dataset for Map and Traffic Scene Understanding</div>
       <div class="authors">Xu Cao, Tong Zhou, Yunsheng Ma, <span class="me">Wenqian Ye</span>, Can Cui, Kun Tang, Zhipeng Cao, Kaizhao Liang, Ziran Wang, James Rehg, Chao Zheng</div>
@@ -239,7 +344,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="3fE2CSJIrl8C" data-tags="applications">
       <span class="venue-tag">EMNLP Findings'24</span>
       <div class="title">Learning Autonomous Driving Tasks via Human Feedbacks with Large Language Models</div>
       <div class="authors">Yunsheng Ma, Xu Cao, <span class="me">Wenqian Ye</span>, Can Cui, Kai Mei, Ziran Wang</div>
@@ -247,7 +352,7 @@
       <div class="paper-links"><a href="https://aclanthology.org/2024.findings-emnlp.287/" target="_blank">PDF</a></div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="UeHWp8X0CEIC" data-tags="foundation">
       <span class="venue-tag">ECCV'24</span>
       <div class="title">Benchmarking Spurious Bias in Few-Shot Image Classifiers</div>
       <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
@@ -258,7 +363,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="0EnyYjriUFMC" data-tags="foundation">
       <span class="venue-tag">KDD'24</span>
       <div class="title">Spuriousness-Aware Meta-Learning for Learning Robust Classifiers</div>
       <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
@@ -269,7 +374,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="roLk4NBRz8UC" data-tags="foundation">
       <span class="venue-tag">IJCAI'24</span>
       <div class="title">Learning Robust Classifiers with Self-Guided Spurious Correlation Mitigation</div>
       <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
@@ -280,7 +385,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="KlAtU1dfN6UC" data-tags="selected applications">
       <span class="venue-tag">ML4H'24</span>
       <div class="title">MpoxVLM: A Vision-Language Model for Diagnosing Skin Lesions from Mpox Virus Infection</div>
       <div class="authors">Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Kenny Moise, Megan Coffee</div>
@@ -288,7 +393,7 @@
       <div class="paper-links"><a href="https://arxiv.org/abs/2411.10888" target="_blank">arXiv</a></div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="Zph67rFs4hoC" data-tags="applications">
       <span class="venue-tag">ML4H'24</span>
       <div class="title">EHRMamba: Towards Generalizable and Scalable Foundation Models for Electronic Health Records</div>
       <div class="authors">Adibvafa Fallahpour, Mahshid Alinoori, <span class="me">Wenqian Ye</span>, Xu Cao, Arash Afkanpour, Amrit Krishnan</div>
@@ -299,24 +404,25 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="IjCSPb-OGe4C" data-tags="applications">
       <span class="venue-tag">WACVW'24</span>
       <div class="title">A Survey on Multimodal Large Language Models for Autonomous Driving</div>
       <div class="authors">Can Cui&dagger;, Yunsheng Ma&dagger;, Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Yang Zhou, Kaizhao Liang, Jintai Chen, Juanwu Lu, Zichong Yang, Kuei-Da Liao, Tianren Gao, Erlong Li, Kun Tang, Zhipeng Cao, Tong Zhou, Ao Liu, Xinrui Yan, Shuqi Mei, Jianguo Cao, Ziran Wang, Chao Zheng</div>
       <div class="journal">IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), 2024.</div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
+    <div class="paper" data-scholar="ULOm3_A8WrAC" data-tags="applications">
+      <span class="venue-tag preprint">Tech Report</span>
       <div class="title">Medical Video Generation for Disease Progression Simulation</div>
       <div class="authors">Xu Cao, Kaizhao Liang, Kuei-Da Liao, Tianren Gao, <span class="me">Wenqian Ye</span>, Jintai Chen, Zhiguang Ding, Jianguo Cao, James M. Rehg, Jimeng Sun</div>
       <div class="journal">arXiv preprint, 2024.</div>
       <div class="paper-links"><a href="https://arxiv.org/abs/2411.11943" target="_blank">arXiv</a></div>
     </div>
 
+
     <div class="year-head">2023</div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="_FxGoFyzp5QC" data-tags="selected foundation">
       <span class="venue-tag">UAI'23</span>
       <div class="title">Mitigating Transformer Overconfidence via Lipschitz Regularization</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Yunsheng Ma, Xu Cao, Kun Tang</div>
@@ -324,7 +430,7 @@
       <div class="paper-links"><a href="https://proceedings.mlr.press/v216/ye23a/ye23a.pdf" target="_blank">PDF</a></div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="hqOjcs7Dif8C" data-tags="applications">
       <span class="venue-tag">ITSC'23</span>
       <div class="title">CEMFormer: Learning to Predict Driver Intentions from In-Cabin and External Cameras via Spatial-Temporal Transformers</div>
       <div class="authors">Yunsheng Ma, <span class="me">Wenqian Ye</span>, Xu Cao, Amr Abdelraouf, Kyungtae Han, Rohit Gupta, Ziran Wang</div>
@@ -332,7 +438,7 @@
       <div class="paper-links"><a href="https://arxiv.org/abs/2305.07840" target="_blank">arXiv</a></div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="d1gkVwhDpl0C" data-tags="applications">
       <span class="venue-tag">ICASSP'23</span>
       <div class="title">ViTASD: Robust ViT Baselines for Autism Spectrum Disorder Facial Detection</div>
       <div class="authors">Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Elena Sizikova, Xue Bai, Megan Coffee, Hongwu Zeng, Jianguo Cao</div>
@@ -343,7 +449,7 @@
       </div>
     </div>
 
-    <div class="paper">
+    <div class="paper" data-scholar="LkGwnXOMwfcC" data-tags="foundation">
       <span class="venue-tag">AAAI'23 Workshop</span>
       <div class="title">Uncertainty Estimation in Deterministic Vision Transformer</div>
       <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Yunsheng Ma&dagger;, Xu Cao</div>
@@ -351,458 +457,23 @@
       <div class="paper-links"><a href="https://charliezhaoyinpeng.github.io/UDM-AAAI23/assets/papers/3/CameraReady/UDM_AAAI_23_camera_ready.pdf" target="_blank">PDF</a></div>
     </div>
 
-    <div class="paper">
-      <span class="venue-tag">CoRL Workshop'23</span>
+    <div class="paper" data-scholar="Se3iqnhoufwC" data-tags="">
+      <span class="venue-tag">CoRL'23 Workshop</span>
       <div class="title">Imagined Subgoals for Hierarchical Goal-Conditioned Policies</div>
       <div class="authors">Xuhui Kang, <span class="me">Wenqian Ye</span>, Yen-Ling Kuo</div>
       <div class="journal">CoRL Workshop on Learning Effective Abstractions for Planning (LEAP), 2023.</div>
       <div class="paper-links"><a href="https://openreview.net/forum?id=8DZ9HlcZzS" target="_blank">OpenReview</a></div>
     </div>
 
+
     <div class="year-head">2021</div>
 
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
+    <div class="paper" data-scholar="W7OEmFMy1HYC" data-tags="">
+      <span class="venue-tag preprint">Tech Report</span>
       <div class="title">Adversarial Examples Generation for Reducing Implicit Gender Bias in Pre-trained Models</div>
       <div class="authors"><span class="me">Wenqian Ye</span>, Fei Xu, Yaojia Huang, Cassie Huang</div>
       <div class="journal">arXiv preprint, 2021.</div>
       <div class="paper-links"><a href="https://arxiv.org/abs/2110.01094" target="_blank">arXiv</a></div>
-    </div>
-
-  </div>
-
-  <!-- ═══════════════ SELECTED ═══════════════ -->
-  <div class="tab-pane" id="pub-selected">
-
-    <div class="year-head">Preprints / Under Review</div>
-
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">A Sober Look at Agentic Misalignment in Automated Workflows</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
-      <div class="journal">Under review, 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2605.24197" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">Demystifying and Accelerating Emergence to New Tasks in Reinforcement Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
-      <div class="journal">Under review, 2026.</div>
-    </div>
-
-    <div class="year-head">2026</div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'26</span><span class="badge">Oral @ NeurIPS RBFM</span>
-      <div class="title">MM-SpuBench: Towards Better Understanding of Spurious Biases in Multimodal LLMs</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Bohan Liu, Guangtao Zheng, Di Wang, Xu Cao, Yunsheng Ma, Bolin Lai, James Rehg, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2406.17126" target="_blank">arXiv</a>
-        <a href="https://huggingface.co/datasets/mmbench/MM-SpuBench" target="_blank">Data</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">AAAI'26</span>
-      <div class="title">SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Di Wang, Guangtao Zheng, Bohan Liu, Aidong Zhang</div>
-      <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2511.13005" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2025</div>
-
-    <div class="paper">
-      <span class="venue-tag">NeurIPS'25</span>
-      <div class="title">Rectifying Shortcut Behaviors in Preference-based Reward Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
-      <div class="journal">Conference on Neural Information Processing Systems (NeurIPS), 2025.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2510.19050" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'25</span><span class="badge award">🏆 Best Paper Award</span>
-      <div class="title">Improving Group Robustness on Spurious Correlation via Evidential Alignment</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2025.</div>
-      <div class="note">Best Paper Award (1 of ~3,000 submissions).</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2506.11347" target="_blank">arXiv</a>
-        <a href="https://github.com/wenqian-ye/evidential_alignment" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ICML'25</span>
-      <div class="title">NeuronTune: Towards Self-Guided Spurious Bias Mitigation</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">International Conference on Machine Learning (ICML), 2025.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2505.24048" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/NeuronTune" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">TMLR'25</span>
-      <div class="title">The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Luyang Jiang&dagger;, Eric Xie&dagger;, Guangtao Zheng, Yunsheng Ma, Xu Cao, Dongliang Guo, Daiqing Qi, Zeyu He, Yijun Tian, Megan Coffee, Zhe Zeng, Sheng Li, Ting-hao (Kenneth) Huang, Ziran Wang, James M. Rehg, Henry Kautz, Aidong Zhang</div>
-      <div class="journal">Transactions on Machine Learning Research (TMLR), 2025. Shorter version at the ICML DMLR Workshop, 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2402.12715" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2024</div>
-
-    <div class="paper">
-      <span class="venue-tag">CVPR'24</span>
-      <div class="title">LaMPilot: An Open Benchmark Dataset for Autonomous Driving with Language Model Programs</div>
-      <div class="authors">Yunsheng Ma, Can Cui, Xu Cao, <span class="me">Wenqian Ye</span>, Peiran Liu, Juanwu Lu, Amr Abdelraouf, Rohit Gupta, Kyungtae Han, Aniket Bera, James Rehg, Ziran Wang</div>
-      <div class="journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024.</div>
-      <div class="paper-links">
-        <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_LaMPilot_An_Open_Benchmark_Dataset_for_Autonomous_Driving_with_Language_CVPR_2024_paper.pdf" target="_blank">PDF</a>
-        <a href="https://github.com/PurdueDigitalTwin/LaMPilot" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ML4H'24</span>
-      <div class="title">MpoxVLM: A Vision-Language Model for Diagnosing Skin Lesions from Mpox Virus Infection</div>
-      <div class="authors">Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Kenny Moise, Megan Coffee</div>
-      <div class="journal">Machine Learning for Health Symposium (ML4H), 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2411.10888" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2023</div>
-
-    <div class="paper">
-      <span class="venue-tag">UAI'23</span>
-      <div class="title">Mitigating Transformer Overconfidence via Lipschitz Regularization</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Yunsheng Ma, Xu Cao, Kun Tang</div>
-      <div class="journal">Conference on Uncertainty in Artificial Intelligence (UAI), 2023.</div>
-      <div class="paper-links"><a href="https://proceedings.mlr.press/v216/ye23a/ye23a.pdf" target="_blank">PDF</a></div>
-    </div>
-
-  </div>
-
-  <!-- ═══════════════ ML FOUNDATION ═══════════════ -->
-  <div class="tab-pane" id="pub-foundation">
-
-    <div class="year-head">2026</div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'26</span>
-      <div class="title">Concept-Residual Representation Expansion for Robustness to Spurious Correlations</div>
-      <div class="authors">Eric Xie, Guangzhi Xiong, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026.</div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">AAAI'26</span>
-      <div class="title">SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Di Wang, Guangtao Zheng, Bohan Liu, Aidong Zhang</div>
-      <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2511.13005" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2025</div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'25</span><span class="badge award">🏆 Best Paper Award</span>
-      <div class="title">Improving Group Robustness on Spurious Correlation via Evidential Alignment</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2025.</div>
-      <div class="note">Best Paper Award (1 of ~3,000 submissions).</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2506.11347" target="_blank">arXiv</a>
-        <a href="https://github.com/wenqian-ye/evidential_alignment" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">TMLR'25</span>
-      <div class="title">The Clever Hans Mirage: A Comprehensive Survey on Spurious Correlations in Machine Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Luyang Jiang&dagger;, Eric Xie&dagger;, Guangtao Zheng, Yunsheng Ma, Xu Cao, Dongliang Guo, Daiqing Qi, Zeyu He, Yijun Tian, Megan Coffee, Zhe Zeng, Sheng Li, Ting-hao (Kenneth) Huang, Ziran Wang, James M. Rehg, Henry Kautz, Aidong Zhang</div>
-      <div class="journal">Transactions on Machine Learning Research (TMLR), 2025. Shorter version at the ICML DMLR Workshop, 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2402.12715" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ICML'25</span>
-      <div class="title">NeuronTune: Towards Self-Guided Spurious Bias Mitigation</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">International Conference on Machine Learning (ICML), 2025.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2505.24048" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/NeuronTune" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">IJCAI'25</span>
-      <div class="title">ShortcutProbe: Probing Prediction Shortcuts for Learning Robust Models</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">International Joint Conference on Artificial Intelligence (IJCAI), 2025.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2505.13910" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/ShortcutProbe" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">CIKM'25</span>
-      <div class="title">Towards Unveiling Predictive Uncertainty Vulnerabilities in the Context of the Right to Be Forgotten</div>
-      <div class="authors">Wei Qian, Chenxu Zhao, Yangyi Li, <span class="me">Wenqian Ye</span>, Mengdi Huai</div>
-      <div class="journal">ACM International Conference on Information and Knowledge Management (CIKM), 2025.</div>
-      <div class="paper-links"><a href="https://arxiv.org/pdf/2508.07458" target="_blank">PDF</a></div>
-    </div>
-
-    <div class="year-head">2024</div>
-
-    <div class="paper">
-      <span class="venue-tag">ECCV'24</span>
-      <div class="title">Benchmarking Spurious Bias in Few-Shot Image Classifiers</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">European Conference on Computer Vision (ECCV), 2024.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2409.02882" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/FewSTAB" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'24</span>
-      <div class="title">Spuriousness-Aware Meta-Learning for Learning Robust Classifiers</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2024.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2406.10742" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/SPUME" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">IJCAI'24</span>
-      <div class="title">Learning Robust Classifiers with Self-Guided Spurious Correlation Mitigation</div>
-      <div class="authors">Guangtao Zheng, <span class="me">Wenqian Ye</span>, Aidong Zhang</div>
-      <div class="journal">International Joint Conference on Artificial Intelligence (IJCAI), 2024.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2405.03649" target="_blank">arXiv</a>
-        <a href="https://github.com/gtzheng/LBC" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="year-head">2023</div>
-
-    <div class="paper">
-      <span class="venue-tag">UAI'23</span>
-      <div class="title">Mitigating Transformer Overconfidence via Lipschitz Regularization</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Yunsheng Ma, Xu Cao, Kun Tang</div>
-      <div class="journal">Conference on Uncertainty in Artificial Intelligence (UAI), 2023.</div>
-      <div class="paper-links"><a href="https://proceedings.mlr.press/v216/ye23a/ye23a.pdf" target="_blank">PDF</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">AAAI'23 Workshop</span>
-      <div class="title">Uncertainty Estimation in Deterministic Vision Transformer</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>&dagger;, Yunsheng Ma&dagger;, Xu Cao</div>
-      <div class="journal">AAAI Workshop on Uncertainty Reasoning and Quantification in Decision Making (UDM), 2023.</div>
-      <div class="paper-links"><a href="https://charliezhaoyinpeng.github.io/UDM-AAAI23/assets/papers/3/CameraReady/UDM_AAAI_23_camera_ready.pdf" target="_blank">PDF</a></div>
-    </div>
-
-  </div>
-
-  <!-- ═══════════════ SAFETY ALIGNMENT ═══════════════ -->
-  <div class="tab-pane" id="pub-safety">
-
-    <div class="year-head">Preprints / Under Review</div>
-
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">A Sober Look at Agentic Misalignment in Automated Workflows</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
-      <div class="journal">Under review, 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2605.24197" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2026</div>
-
-    <div class="paper">
-      <span class="venue-tag">ECCV'26</span>
-      <div class="title">Towards Robustness against Typographic Attack with Training-free Concept Localization</div>
-      <div class="authors">Bohan Liu, <span class="me">Wenqian Ye</span>, Guangzhi Xiong, Zhenghao He, Sanchit Sinha, Aidong Zhang</div>
-      <div class="journal">European Conference on Computer Vision (ECCV), 2026.</div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">KDD'26</span><span class="badge">Oral @ NeurIPS RBFM</span>
-      <div class="title">MM-SpuBench: Towards Better Understanding of Spurious Biases in Multimodal LLMs</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Bohan Liu, Guangtao Zheng, Di Wang, Xu Cao, Yunsheng Ma, Bolin Lai, James Rehg, Aidong Zhang</div>
-      <div class="journal">ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2026.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2406.17126" target="_blank">arXiv</a>
-        <a href="https://huggingface.co/datasets/mmbench/MM-SpuBench" target="_blank">Data</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">AAAI'26</span>
-      <div class="title">SAGE: Spuriousness-Aware Guided Prompt Exploration for Mitigating Multimodal Bias</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Di Wang, Guangtao Zheng, Bohan Liu, Aidong Zhang</div>
-      <div class="journal">AAAI Conference on Artificial Intelligence (AAAI), 2026.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2511.13005" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2025</div>
-
-    <div class="paper">
-      <span class="venue-tag">NeurIPS'25</span>
-      <div class="title">Rectifying Shortcut Behaviors in Preference-based Reward Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, Guangtao Zheng, Aidong Zhang</div>
-      <div class="journal">Conference on Neural Information Processing Systems (NeurIPS), 2025.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2510.19050" target="_blank">arXiv</a></div>
-    </div>
-
-  </div>
-
-  <!-- ═══════════════ AI FOR SCIENTIFIC DISCOVERY ═══════════════ -->
-  <div class="tab-pane" id="pub-discovery">
-
-    <div class="year-head">Preprints / Under Review</div>
-
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">Demystifying and Accelerating Emergence to New Tasks in Reinforcement Learning</div>
-      <div class="authors"><span class="me">Wenqian Ye</span>, et al.</div>
-      <div class="journal">Under review, 2026.</div>
-    </div>
-
-    <div class="year-head">2024</div>
-
-    <div class="paper">
-      <span class="venue-tag">ML4H'24</span>
-      <div class="title">MpoxVLM: A Vision-Language Model for Diagnosing Skin Lesions from Mpox Virus Infection</div>
-      <div class="authors">Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Kenny Moise, Megan Coffee</div>
-      <div class="journal">Machine Learning for Health Symposium (ML4H), 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2411.10888" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ML4H'24</span>
-      <div class="title">EHRMamba: Towards Generalizable and Scalable Foundation Models for Electronic Health Records</div>
-      <div class="authors">Adibvafa Fallahpour, Mahshid Alinoori, <span class="me">Wenqian Ye</span>, Xu Cao, Arash Afkanpour, Amrit Krishnan</div>
-      <div class="journal">Machine Learning for Health Symposium (ML4H), 2024.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2405.14567" target="_blank">arXiv</a>
-        <a href="https://github.com/VectorInstitute/odyssey" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag preprint">Preprint</span>
-      <div class="title">Medical Video Generation for Disease Progression Simulation</div>
-      <div class="authors">Xu Cao, Kaizhao Liang, Kuei-Da Liao, Tianren Gao, <span class="me">Wenqian Ye</span>, Jintai Chen, Zhiguang Ding, Jianguo Cao, James M. Rehg, Jimeng Sun</div>
-      <div class="journal">arXiv preprint, 2024.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2411.11943" target="_blank">arXiv</a></div>
-    </div>
-
-    <div class="year-head">2023</div>
-
-    <div class="paper">
-      <span class="venue-tag">ICASSP'23</span>
-      <div class="title">ViTASD: Robust ViT Baselines for Autism Spectrum Disorder Facial Detection</div>
-      <div class="authors">Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Elena Sizikova, Xue Bai, Megan Coffee, Hongwu Zeng, Jianguo Cao</div>
-      <div class="journal">IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2023.</div>
-      <div class="paper-links">
-        <a href="https://arxiv.org/abs/2210.16943" target="_blank">arXiv</a>
-        <a href="https://github.com/PediaMedAI/ViTASD" target="_blank">Code</a>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- ═══════════════ APPLICATIONS ═══════════════ -->
-  <div class="tab-pane" id="pub-applications">
-
-    <h3 class="sub">Embodied AI &amp; Autonomous Driving</h3>
-
-    <div class="paper">
-      <span class="venue-tag">IROS'25</span>
-      <div class="title">On-Board Vision-Language Models (VLMs) for Personalized Motion Control of Autonomous Vehicles</div>
-      <div class="authors">Can Cui, Zichong Yang, Yupeng Zhou, Juntong Peng, Sung-Yeon Park, Cong Zhang, Yunsheng Ma, Xu Cao, <span class="me">Wenqian Ye</span>, Yiheng Feng, Jitesh H. Panchal, Lingxi Li, Yaobin Chen, Ziran Wang</div>
-      <div class="journal">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025.</div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">WACV'25</span>
-      <div class="title">Position: Prospective of Autonomous Driving — Multimodal LLMs, World Models, Embodied Intelligence, AI Alignment, and Mamba</div>
-      <div class="authors">Yunsheng Ma, <span class="me">Wenqian Ye</span>, Can Cui, et al.</div>
-      <div class="journal">IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2025.</div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">CVPR'24</span>
-      <div class="title">MAPLM: A Real-World Large-Scale Vision-Language Dataset for Map and Traffic Scene Understanding</div>
-      <div class="authors">Xu Cao, Tong Zhou, Yunsheng Ma, <span class="me">Wenqian Ye</span>, Can Cui, Kun Tang, Zhipeng Cao, Kaizhao Liang, Ziran Wang, James Rehg, Chao Zheng</div>
-      <div class="journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024.</div>
-      <div class="paper-links">
-        <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Cao_MAPLM_A_Real-World_Large-Scale_Vision-Language_Benchmark_for_Map_and_Traffic_CVPR_2024_paper.pdf" target="_blank">PDF</a>
-        <a href="https://github.com/LLVM-AD/MAPLM" target="_blank">Code</a>
-        <a href="https://drive.google.com/drive/folders/1cqFjBH8MLeP6nKFM0l7oV-Srfke-Mx1R" target="_blank">Data</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">CVPR'24</span>
-      <div class="title">LaMPilot: An Open Benchmark Dataset for Autonomous Driving with Language Model Programs</div>
-      <div class="authors">Yunsheng Ma, Can Cui, Xu Cao, <span class="me">Wenqian Ye</span>, Peiran Liu, Juanwu Lu, Amr Abdelraouf, Rohit Gupta, Kyungtae Han, Aniket Bera, James Rehg, Ziran Wang</div>
-      <div class="journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2024.</div>
-      <div class="paper-links">
-        <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_LaMPilot_An_Open_Benchmark_Dataset_for_Autonomous_Driving_with_Language_CVPR_2024_paper.pdf" target="_blank">PDF</a>
-        <a href="https://github.com/PurdueDigitalTwin/LaMPilot" target="_blank">Code</a>
-      </div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">EMNLP Findings'24</span>
-      <div class="title">Learning Autonomous Driving Tasks via Human Feedbacks with Large Language Models</div>
-      <div class="authors">Yunsheng Ma, Xu Cao, <span class="me">Wenqian Ye</span>, Can Cui, Kai Mei, Ziran Wang</div>
-      <div class="journal">Findings of the Conference on Empirical Methods in Natural Language Processing (EMNLP Findings), 2024.</div>
-      <div class="paper-links"><a href="https://aclanthology.org/2024.findings-emnlp.287/" target="_blank">PDF</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">WACVW'24</span>
-      <div class="title">A Survey on Multimodal Large Language Models for Autonomous Driving</div>
-      <div class="authors">Can Cui&dagger;, Yunsheng Ma&dagger;, Xu Cao&dagger;, <span class="me">Wenqian Ye</span>&dagger;, Yang Zhou, Kaizhao Liang, Jintai Chen, Juanwu Lu, Zichong Yang, Kuei-Da Liao, Tianren Gao, Erlong Li, Kun Tang, Zhipeng Cao, Tong Zhou, Ao Liu, Xinrui Yan, Shuqi Mei, Jianguo Cao, Ziran Wang, Chao Zheng</div>
-      <div class="journal">IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW), 2024.</div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ITSC'23</span>
-      <div class="title">CEMFormer: Learning to Predict Driver Intentions from In-Cabin and External Cameras via Spatial-Temporal Transformers</div>
-      <div class="authors">Yunsheng Ma, <span class="me">Wenqian Ye</span>, Xu Cao, Amr Abdelraouf, Kyungtae Han, Rohit Gupta, Ziran Wang</div>
-      <div class="journal">IEEE International Conference on Intelligent Transportation Systems (ITSC), 2023.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2305.07840" target="_blank">arXiv</a></div>
-    </div>
-
-    <h3 class="sub">AI for Health</h3>
-
-    <div class="paper">
-      <span class="venue-tag">COLM'25</span>
-      <div class="title">What is the Visual Cognition Gap between Humans and Multimodal LLMs?</div>
-      <div class="authors">Xu Cao, Yifan Shen, Bolin Lai, <span class="me">Wenqian Ye</span>, Yunsheng Ma, Joerg Heintz, Jintai Chen, Jianguo Cao, James M. Rehg</div>
-      <div class="journal">Conference on Language Modeling (COLM), 2025.</div>
-      <div class="paper-links"><a href="https://arxiv.org/pdf/2406.10424" target="_blank">PDF</a></div>
-    </div>
-
-    <div class="paper">
-      <span class="venue-tag">ML4H'24</span>
-      <div class="title">Recent Advances, Applications and Open Challenges in Machine Learning for Health: Reflections from Research Roundtables at the ML4H 2024 Symposium</div>
-      <div class="authors">Amin Adibi, Xu Cao, Zongliang Ji, Jivat Neet Kaur, Winston Chen, Elizabeth Healey, Brighton Nuwagira, <span class="me">Wenqian Ye</span>, et al.</div>
-      <div class="journal">Machine Learning for Health (ML4H) Symposium, Research Roundtables, 2025.</div>
-      <div class="paper-links"><a href="https://arxiv.org/abs/2502.06693" target="_blank">arXiv</a></div>
     </div>
 
   </div>
@@ -815,6 +486,6 @@
   <a href="https://github.com/wenqian-ye" target="_blank">GitHub</a>
 </footer>
 
-<script src="/assets/js/main.js"></script>
+<script src="/assets/js/main.js?v=20261202"></script>
 </body>
 </html>

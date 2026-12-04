@@ -2,3 +2,6 @@
 *.DS_Store
 ToDo.todo
 README.md
+_site/
+*CV*.zip
+__pycache__/
