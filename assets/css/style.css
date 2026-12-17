@@ -130,7 +130,7 @@ p { margin-bottom: 0.75rem; }
 .links a i { font-size: 14px; }
 
 /* ── Research temple ────────────────────────────────────────────────────── */
-.pyr { --w: 370px; --gap: 24px; display: grid; grid-template-columns: var(--w) 1fr; column-gap: var(--gap); margin: 1.6rem 0 2rem; }
+.pyr { --w: 320px; --gap: 24px; display: grid; grid-template-columns: var(--w) 1fr; column-gap: var(--gap); margin: 1.6rem 0 2rem; }
 .pyr-fig { display: block; width: var(--w); height: auto; overflow: visible; }
 .pyr-fig path {
   color: color-mix(in srgb, var(--f) var(--fade, 100%), #fff); fill: currentColor; stroke: currentColor;
@@ -165,7 +165,7 @@ p { margin-bottom: 0.75rem; }
   width: 8px; height: 8px; margin-top: -3.25px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px #fff;
 }
 .pyr-name { display: none; }
-.pyr-info p { margin: 0 0 0.15rem; font-size: 14.5px; color: #333; line-height: 1.45; text-wrap: balance; }
+.pyr-info p { margin: 0 0 0.15rem; font-size: 14.5px; color: #333; line-height: 1.45; text-wrap: pretty; }
 .pyr-papers { font-size: 14px; line-height: 1.6; text-wrap: balance; }
 .pyr-papers .pp { white-space: nowrap; }
 .pyr-papers .v { color: var(--muted-2); font-size: 12.5px; }
@@ -207,10 +207,10 @@ p { margin-bottom: 0.75rem; }
   .pyr-name { display: block; font-size: 14.5px; color: var(--c); }
   .pyr-papers .pp { white-space: normal; display: inline-block; }
 }
-.k-si { --c: #2b6cb0; --y: 40.6px; --m: 80.6px; }
-.k-al { --c: #0e7490; --y: 155.3px; --m: 40px; }
-.k-ap { --c: #64748b; --y: 270.6px; --m: 44.3px; }
-.k-fo { --c: #0f766e; --y: 386px; --m: 6.6px; }
+.k-si { --c: #2b6cb0; --y: 40.6px; --m: 141px; }
+.k-al { --c: #0e7490; --y: 140px; --m: 24px; }
+.k-ap { --c: #64748b; --y: 240.2px; --m: 31.9px; }
+.k-fo { --c: #0f766e; --y: 351.5px; --m: 20px; }
 .award { color: var(--award); font-weight: 600; }
 .ri-intro { font-size: 16px; color: #333; margin-bottom: 1rem; }
 .ri-intro strong { color: var(--accent-dark); font-weight: 700; }
