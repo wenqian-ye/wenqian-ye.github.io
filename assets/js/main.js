@@ -80,7 +80,7 @@
     .catch(function () {});
 })();
 
-/* Research pyramid: the layers rise from the base when the figure scrolls into view. */
+/* Research temple: the parts rise from the base when the figure scrolls into view. */
 (function () {
   var pyr = document.querySelector(".pyr");
   if (!pyr || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
