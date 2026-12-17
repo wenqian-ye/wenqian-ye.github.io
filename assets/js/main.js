@@ -79,3 +79,45 @@
     })
     .catch(function () {});
 })();
+
+/* Research pyramid: the layers rise from the base when the figure scrolls into view. */
+(function () {
+  var pyr = document.querySelector(".pyr");
+  if (!pyr || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  pyr.classList.add("pre");
+  new IntersectionObserver(function (entries, io) {
+    if (!entries[0].isIntersecting) return;
+    io.disconnect();
+    requestAnimationFrame(function () { pyr.classList.add("in"); });
+    setTimeout(function () { pyr.classList.remove("pre", "in"); }, 1400);
+  }, { rootMargin: "0px 0px -12% 0px" }).observe(pyr);
+})();
+
+/* Tooltips: any element with data-tip shows its text above itself on hover or keyboard focus. */
+(function () {
+  if (!window.matchMedia("(hover: hover)").matches) return;
+  var tip = null;
+  function hide() { if (tip) tip.hidden = true; }
+  function show(e) {
+    var el = e.target.closest && e.target.closest("[data-tip]");
+    if (!el) return;
+    if (!tip) {
+      tip = document.createElement("div");
+      tip.className = "tip";
+      tip.setAttribute("role", "tooltip");
+      document.body.appendChild(tip);
+    }
+    tip.textContent = el.getAttribute("data-tip");
+    tip.hidden = false;
+    var r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
+    var x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), document.documentElement.clientWidth - w - 8);
+    var y = r.top - h - 8 < 72 ? r.bottom + 8 : r.top - h - 8;
+    tip.style.left = x + window.scrollX + "px";
+    tip.style.top = y + window.scrollY + "px";
+  }
+  document.addEventListener("mouseover", show);
+  document.addEventListener("focusin", show);
+  document.addEventListener("mouseout", function (e) { if (e.target.closest && e.target.closest("[data-tip]")) hide(); });
+  document.addEventListener("focusout", hide);
+  window.addEventListener("scroll", hide, { passive: true });
+})();

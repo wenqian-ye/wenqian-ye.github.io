@@ -59,7 +59,7 @@ nav ul a:hover { color: var(--accent); text-decoration: none; }
 nav ul a.active { color: var(--accent); font-weight: 600; }
 
 /* ── Layout ─────────────────────────────────────────────────────────────── */
-.container { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+.container { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
 section { margin-bottom: 2.5rem; }
 
 h1.page-title { font-size: 26px; font-weight: 600; margin-bottom: 0.5rem; }
@@ -129,17 +129,74 @@ p { margin-bottom: 0.75rem; }
 .count { margin-left: 3px; padding-left: 8px; border-left: 1px solid; border-color: inherit; font-variant-numeric: tabular-nums; }
 .links a i { font-size: 14px; }
 
-/* ── Research interests list (themed) ──────────────────────────────────── */
-ul.interests { list-style: none; padding: 0; }
-ul.interests > li {
-  font-size: 16px;
-  margin-bottom: 0.85rem;
-  padding-left: 1rem;
-  border-left: 2px solid var(--accent-border);
+/* ── Research pyramid ───────────────────────────────────────────────────── */
+.pyr { --w: 320px; --gap: 30px; display: grid; gap: 8px; margin: 1.6rem 0 0.9rem; }
+.pyr-row { display: grid; grid-template-columns: var(--w) 1fr; transition: opacity 0.3s; }
+.pyr-row.l1 { --c: #2b6cb0; --hi: #4a86c8; --m: 28.4; }
+.pyr-row.l2 { --c: #0e7490; --hi: #2a8ba6; --m: 18.5; }
+.pyr-row.l3 { --c: #0f766e; --hi: #2a8b82; --m: 8.6; }
+.pyr-row.base { --c: #64748b; --m: 0; margin-top: 4px; }
+.pyr-tier {
+  position: relative; display: flex; align-items: center; justify-content: center; min-height: 92px; padding: 0 2.6rem;
+  color: #fff; font-size: 15px; font-weight: 650; line-height: 1.25; text-align: center; letter-spacing: 0.01em;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2); filter: drop-shadow(0 4px 7px rgba(20, 50, 70, 0.16));
+  transition: transform 0.3s, filter 0.3s;
 }
-ul.interests .theme { color: var(--accent-dark); font-weight: 700; }
-ul.interests .reps { display: block; margin-top: 3px; font-size: 15px; color: var(--muted-2); }
-ul.interests .reps a { white-space: nowrap; }
+.pyr-tier:hover { text-decoration: none; }
+.pyr-tier:focus-visible { outline: 2px solid var(--c); outline-offset: 3px; border-radius: 6px; }
+.pyr-tier svg { position: absolute; top: 4px; left: 4px; width: calc(100% - 8px); height: calc(100% - 8px); overflow: visible; }
+.pyr-tier polygon { stroke-width: 8px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.pyr-tier stop:first-child { stop-color: var(--hi); }
+.pyr-tier stop:last-child { stop-color: var(--c); }
+.pyr-tier span { position: relative; }
+.l1 .pyr-tier span { max-width: 8.6em; }
+.base .pyr-tier {
+  min-height: 52px; align-self: center; border-radius: 10px; background: linear-gradient(#f4f6f8, #e7ebef);
+  box-shadow: inset 0 1px 0 #fff, 0 1px 2px rgba(20, 50, 70, 0.1); color: #3f4650; text-shadow: none; filter: none;
+}
+.pyr-info { position: relative; align-self: center; margin-left: var(--gap); padding: 0.5rem 0.9rem; border-radius: 10px; transition: background-color 0.3s; }
+.pyr-info::before {
+  content: ""; position: absolute; top: 50%; right: 100%; width: calc(var(--gap) + var(--w) * var(--m) / 100);
+  border-top: 1.5px dashed #c8d2d8; transition: border-color 0.3s;
+}
+.pyr-info::after {
+  content: ""; position: absolute; top: 50%; right: calc(100% + var(--gap) + var(--w) * var(--m) / 100 - 4px);
+  width: 8px; height: 8px; margin-top: -3.25px; border-radius: 50%; background: var(--c); box-shadow: 0 0 0 2px #fff;
+}
+.pyr-name { display: none; }
+.pyr-info p { margin: 0 0 0.15rem; font-size: 14.5px; color: #333; line-height: 1.45; }
+.pyr-papers { font-size: 14px; line-height: 1.6; }
+.pyr-papers .pp { white-space: nowrap; }
+.pyr-papers .v { color: var(--muted-2); font-size: 12.5px; }
+.pyr-papers .sep { color: #c3c7cd; }
+.pyr:has(.pyr-row:hover) .pyr-row:not(:hover),
+.pyr:has(.pyr-row:focus-within) .pyr-row:not(:focus-within) { opacity: 0.4; }
+.pyr-row:hover .pyr-tier, .pyr-row:focus-within .pyr-tier { transform: translateY(-3px); filter: drop-shadow(0 10px 14px rgba(20, 50, 70, 0.26)) brightness(1.06); }
+.pyr-row:hover .pyr-info, .pyr-row:focus-within .pyr-info { background-color: color-mix(in srgb, var(--c) 8%, #fff); }
+.pyr-row:hover .pyr-info::before, .pyr-row:focus-within .pyr-info::before { border-top-style: solid; border-color: var(--c); }
+.pyr.pre .pyr-row { opacity: 0; transform: translateY(18px); }
+.pyr.in .pyr-row { opacity: 1; transform: none; transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.pyr.in .l3 { transition-delay: 0.15s; }
+.pyr.in .l2 { transition-delay: 0.3s; }
+.pyr.in .l1 { transition-delay: 0.45s; }
+.tip {
+  position: absolute; z-index: 30; max-width: 300px; padding: 6px 10px; border-radius: 7px; background: #1f2933; color: #fff;
+  font-size: 13px; line-height: 1.4; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18); pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pyr-row, .pyr-tier, .pyr-info { transition: none; }
+}
+@media (max-width: 760px) {
+  .pyr { --w: 100%; gap: 6px; }
+  .pyr-row { display: contents; }
+  .pyr-tier { min-height: 56px; padding: 0 1.4rem; font-size: 14px; }
+  .l1 .pyr-tier { grid-row: 1; } .l2 .pyr-tier { grid-row: 2; } .l3 .pyr-tier { grid-row: 3; } .base .pyr-tier { grid-row: 4; min-height: 44px; }
+  .pyr-info { margin: 0; padding: 0.3rem 0 0.3rem 0.9rem; border-left: 3px solid var(--c); border-radius: 0; }
+  .l1 .pyr-info { margin-top: 0.9rem; }
+  .pyr-info::before, .pyr-info::after { display: none; }
+  .pyr-name { display: block; font-size: 14.5px; color: var(--c); }
+  .pyr-papers .pp { white-space: normal; display: inline-block; }
+}
 .award { color: var(--award); font-weight: 600; }
 .ri-intro { font-size: 16px; color: #333; margin-bottom: 1rem; }
 .ri-intro strong { color: var(--accent-dark); font-weight: 700; }
@@ -299,3 +356,7 @@ footer.site a { color: var(--accent); }
   .links { justify-content: center; }
   .tl-top { flex-direction: column; gap: 0.1rem; align-items: flex-start; }
 }
+
+/* small logo before a name in the bio */
+.with-logo { white-space: nowrap; }
+.with-logo img { height: 1em; margin: 0 0.25em 0 0.05em; vertical-align: -0.125em; }
